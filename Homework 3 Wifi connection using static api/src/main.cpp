@@ -11,9 +11,8 @@ const char* WIFI_PASSWORD = "nomi1234";
 #else
 
 // Physical ESP32 WiFi
-const char* WIFI_SSID = "Anonymous";
-const char* WIFI_PASSWORD = "nomi1234";
-
+const char* WIFI_SSID = "O";
+const char* WIFI_PASSWORD = "12345678910";
 IPAddress staticIP(10, 13, 16, 200);
 IPAddress gatewayIP(10, 13, 16, 1);
 IPAddress subnetMask(255, 255, 248, 0);
