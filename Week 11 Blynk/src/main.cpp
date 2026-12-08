@@ -13,12 +13,12 @@
 #include <Adafruit_SSD1306.h>
 
 // WiFi Configuration
-char ssid[] = "Wokwi-GUEST";
-char pass[] = "";
+char ssid[] = "O";
+char pass[] = "12345678910";
 
 // DHT22 Configuration
-#define DHT_PIN 19
-#define DHT_TYPE DHT22
+#define DHT_PIN 4
+#define DHT_TYPE DHT11
 
 DHT dht(DHT_PIN, DHT_TYPE);
 
