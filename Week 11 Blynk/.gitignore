@@ -3,6 +3,4 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
-.BLYNK_TEMPLATE_ID
-.BLYNK_TEMPLATE_NAME
-.BLYNK_AUTH_TOKEN
+secrets.h

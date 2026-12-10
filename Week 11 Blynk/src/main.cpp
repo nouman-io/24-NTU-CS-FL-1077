@@ -1,6 +1,4 @@
-#define BLYNK_TEMPLATE_ID "TMPL6Pt60546R"
-#define BLYNK_TEMPLATE_NAME "Week11 blynk DHT"
-#define BLYNK_AUTH_TOKEN "6xHzY_B8HAWTmb00cX1bQsR0kBubJpQs"
+#include "secrets.h"
 #include <Arduino.h>
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
