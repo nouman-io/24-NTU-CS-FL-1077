@@ -9,8 +9,8 @@
 #include <math.h>
 
 // 2. Apne Wi-Fi ka naam aur password yahan likhein:
-char ssid[] = "O";
-char pass[] = "12345678910";
+char ssid[] = "Infinix HOT 10";
+char pass[] = "hussainjutt67";
 
 #define SCREEN_WIDTH 128
 #define SCREEN_HEIGHT 64
